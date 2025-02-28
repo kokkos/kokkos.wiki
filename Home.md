@@ -1,1 +1,1 @@
-# The Wiki moved to [kokkos.github.io/kokkos-core-wiki](https://kokkos.github.io/kokkos-core-wiki)
+# The Wiki moved to [kokkos.org/kokkos-core-wiki](https://kokkos.org/kokkos-core-wiki)
